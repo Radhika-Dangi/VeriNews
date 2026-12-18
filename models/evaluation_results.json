@@ -1,0 +1,11 @@
+{
+    "accuracy": 95.29,
+    "fake_precision": 96.00,
+    "fake_recall": 92.00,
+    "fake_f1_score": 94.00,
+    "training_time": 6.8,
+    "confusion_matrix": [
+        [7944, 653],
+        [302, 11372]
+    ]
+}
